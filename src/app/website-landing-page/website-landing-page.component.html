@@ -1,0 +1,453 @@
+<!--<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LEVNET</title>
+  
+</head>
+<body>
+
+ 
+<header class="header">
+  <div class="logo">
+    <img src="/assets/cmmb logo.png" alt="Logo" />
+    <span><b>LEVNET</b></span>
+  </div>
+
+  <nav>
+    <a href="#">Product</a>
+    <div class="dropdown" [class.open]="isServicesOpen">
+       <div class="dropdown-toggle" (click)="toggleDropdown('services', $event)">
+         <a href="#">Services</a>
+          <div [class.arrow-down]="!isServicesOpen" [class.arrow-up]="isServicesOpen"></div>
+         </div> <div class="dropdown-menu"> 
+          <div class="dropdown-grid">
+             <div class="column"> 
+              <a href="#">E-Commerce Application Development</a>
+               <a href="#">Mobile Application Design & Development</a> 
+               <a href="#">Software Consulting</a>
+                <a href="#">Cloud Hosting</a>
+               </div>
+                <div class="column">
+                 <a href="#">Blockchain Services</a> 
+                 <a href="#">AI/ML Services</a>
+                  <a href="#">Data Science</a>
+                   <a href="#">Data Centers</a> 
+                  </div>
+                 </div>
+                 </div>
+                 </div>
+
+    <a href="#">Industries</a>
+   
+          
+            <div class="dropdown" [class.open]="isCompanyOpen"> 
+            <div class="dropdown-toggle" (click)="toggleDropdown('company', $event)">
+               <a href="#">Company</a> 
+               <div [class.arrow-down]="!isCompanyOpen" [class.arrow-up]="isCompanyOpen"></div>
+               </div> <div class="dropdown-menu">
+                 <div class="dropdown-grid"> 
+                  <a href="#">Careers</a>
+           </div>
+           </div>
+           </div>
+
+    <a href="#">Blogs</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <div class="admin-button-wrapper">
+  <button class="admin-button" (click)="openAdminModule()">
+    <span class="arrow-wrapper">
+      
+      <span class="arrow">→</span>
+    </span>
+    <span class="btn-text">Click here</span>
+  </button>
+</div>
+</header>
+
+<!--
+<section class="hero">
+  <video autoplay muted loop class="bg-video">
+    <source src="/assets/video/hero-bg.mp4" type="video/mp4" />
+  </video>
+
+  <div class="overlay"></div>
+
+  <div class="hero-content">
+    <h1>Trust <span>LEVNET</span> to be your partner in success.</h1>
+
+   <button class="btn-primary" (click)="onViewMore()">
+  <span class="arrow-wrapper">
+   
+    <span class="arrow">→</span>
+  </span>
+  <span class="btn-text" style="color: black;" >View More</span>
+</button>
+
+  </div>
+</section>
+
+
+
+<section class="intro-section">
+  <div class="intro-container">
+    <div class="intro-image">
+      <div class="hexagon">
+        <img src="/assets/meeting.avif" alt="Team meeting" />
+      </div>
+    </div>
+    <div class="intro-content">
+      <h2>Welcome to LEVNET</h2>
+      <p>
+        What sets LEVNET apart is our dedication to understanding your unique needs. With years of industry expertise, we craft solutions that align with your goals, ensuring agility in a dynamic market. Our team leverages cutting-edge technology and best practices to unlock new opportunities, helping you navigate challenges with confidence.
+      </p>
+      <a href="#" class="cta-button">View More</a>
+    </div>
+  </div>
+</section>
+
+
+<section class="mission-vision-section">
+  <div class="mv-container">
+    <div class="mv-card">
+      <div class="mv-icon">
+        <img src="/assets/mission.png" alt="Mission Icon" />
+      </div>
+      <h3>Our Mission</h3>
+      <p>
+        We believe in building lasting relationships through transparency and collaboration. Our holistic approach focuses on driving efficiency, enhancing productivity, and fostering innovation.
+      </p>
+    </div>
+
+    <div class="mv-card">
+      <div class="mv-icon">
+        <img src="vision-icon.png" alt="Vision Icon" />
+      </div>
+      <h3>Our Vision</h3>
+      <p>
+        Whether you're looking to streamline operations or embrace digital transformation, LEVNET provides scalable solutions that evolve with your business. Let us help you turn your vision into reality.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<section class="smart-solutions-section">
+  <div class="solutions-header">
+    <h2>Smart Solutions For Your Business</h2>
+    <p>
+      We deliver 100% and provide instant response to help you succeed in a constantly changing and challenging business world.
+    </p>
+  </div>
+
+  <div class="solutions-cards">
+    <div class="solution-card">
+    
+      <h3><span>Innovation</span></h3>
+      <p>
+        Leveraging the latest technologies to create future-ready solutions.
+      </p>
+    </div>
+
+    <div class="solution-card">
+      
+      <h3><span>Global Expertise</span></h3>
+      <p>
+        Combining international insights with local market understanding.
+      </p>
+    </div>
+
+    <div class="solution-card">
+     
+      <h3><span> Support</span></h3>
+      <p>
+        Guiding you from strategy to implementation and beyond.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+
+  
+  <section class="timeline-services">
+    <h1><span>Get our exclusive service</span> </h1>
+    <div class="timeline-container">
+
+      <div class="timeline-item left">
+        <div class="content">
+          <h3>Online Branding & SEO Services</h3>
+          <p>Boost your digital presence with LEVNET’s expert online branding and SEO services.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item right">
+        <div class="content">
+          <h3>E-Commerce Applications Development</h3>
+          <p>Unlock your business potential with scalable e-commerce platforms built for growth.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item left">
+        <div class="content">
+          <h3>Staff Augmentation Services</h3>
+          <p>Hire skilled talent and scale your team quickly to meet business demands.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  
+
+  <section class="stats">
+  <div class="fun-facts-header">
+    <p>. Fun Facts . </p>
+   
+    <h2>Exploring fun tidbits and fascinating facts</h2>
+  </div>
+
+  <div class="stats-row">
+    <div class="stat">
+      <h1>20</h1>
+      <p>Specialists</p>
+    </div>
+    <div class="stat active">
+      <h1>120</h1>
+      <p>Happy Clients</p>
+    </div>
+    <div class="stat">
+      <h1>315</h1>
+      <p>Successful Cases</p>
+    </div>
+  </div>
+</section>
+
+<section class="core-tech-section">
+  <div class="core-tech-grid">
+   
+    <div class="core-tech-header">
+      <h2><span>Core Technologies</span></h2>
+      <p>
+        LEVNET Technologies specializes in advanced IT solutions, including software development,
+        e-commerce platforms, web development, CRM systems, and next-gen mobility solutions.
+        We implement Agile methodologies and scalable systems for industries like telecom and
+        supply chain, powered by cloud computing, DevOps, and microservices.
+      </p>
+      <button class="explore-button" (click)="onViewMore()">Explore More</button>
+    </div>
+
+    
+    <div class="accordion-container">
+      <div
+        class="accordion-item"
+        *ngFor="let item of accordionItems; let i = index"
+        [class.active]="activeIndex === i"
+      >
+        <button class="accordion-toggle" (click)="toggleAccordion(i)">
+          {{ item.title }}
+          <b style="color: black;"> {{ activeIndex === i ? '−' : '+' }}</b>
+        </button>
+        <div class="accordion-content" *ngIf="activeIndex === i">
+          <p>{{ item.content }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <div class="footer-cta">
+    <h3>Have Questions? Talk To Us To Learn More!</h3>
+    <button class="explore-button" (click)="onViewMore()">Explore More</button>
+  </div>
+
+  <div class="footer-grid">
+   
+    <div class="footer-column">
+      <h4>LEVNET Technologies</h4>
+      <p>
+        We provide technology-based business process solutions, next-gen mobility solutions, and product development services. Specializing in e-commerce, supply chain management, telecommunications, and enterprise tech, we understand your business needs and deliver unmatched service and results.
+      </p>
+    </div>
+
+    
+    <div class="footer-column">
+      <h4>Resources</h4>
+      <ul>
+        <li>LEVNET e-Environment Solutions Suite (CESS)</li>
+        <li>CESS eDistribution Management Solution</li>
+        <li>CESS eSupply Chain Management Solution</li>
+        <li>Supplier Management</li>
+        <li>Supply Chain Intelligence</li>
+      </ul>
+    </div>
+
+   
+    <div class="footer-column">
+      <h4>Contact Us</h4>
+      <form (submit)="onSendMessage($event)">
+        <input type="text" placeholder="Name" required />
+        <input type="email" placeholder="Email" required />
+        <textarea placeholder="Message" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </div>
+
+ 
+  <div class="footer-bottom">
+    <p>© 2025 LEVNET. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="#">About</a>
+      <a href="#">Our Services</a>
+      <a href="#">Careers</a>
+      <a href="#">Contact Us</a>
+    </div>
+    <div class="footer-social">
+      <i class="fa fa-facebook"></i>
+      <i class="fa fa-instagram"></i>
+      <i class="fa fa-twitter"></i>
+      <i class="fa fa-linkedin"></i>
+    </div>
+  </div>
+</section>
+
+
+</body>
+</html>-->
+
+
+
+<!-- HEADER -->
+<header class="header">
+  <div class="logo">
+    <img src="/assets/cmmb logo.png" alt="Logo" />
+    <span><b>LEVNET</b></span>
+  </div>
+
+  <nav>
+    <a routerLink="/product" routerLinkActive="active">Product</a>
+
+    <!-- Services Dropdown -->
+    <div class="dropdown" [class.open]="isServicesOpen">
+      <div class="dropdown-toggle" (click)="toggleDropdown('services', $event)">
+        <a routerLink="/services" routerLinkActive="active">Services</a>
+        <div [class.arrow-down]="!isServicesOpen" [class.arrow-up]="isServicesOpen"></div>
+      </div>
+
+      <div class="dropdown-menu">
+        <div class="dropdown-grid">
+          <div class="column">
+            <a href="#">E-Commerce Application Development</a>
+            <a href="#">Mobile Application Design & Development</a>
+            <a href="#">Software Consulting</a>
+            <a href="#">Cloud Hosting</a>
+          </div>
+          <div class="column">
+            <a href="#">Blockchain Services</a>
+            <a href="#">AI/ML Services</a>
+            <a href="#">Data Science</a>
+            <a href="#">Data Centers</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!--<a href="#">Industries</a>-->
+
+    <a routerLink="/industries" routerLinkActive="active">Industries</a>
+
+
+    <!-- Company Dropdown -->
+    <div class="dropdown" [class.open]="isCompanyOpen">
+      <div class="dropdown-toggle" (click)="toggleDropdown('company', $event)">
+        <a routerLink="/company" routerLinkActive="active">Company</a>
+        <div [class.arrow-down]="!isCompanyOpen" [class.arrow-up]="isCompanyOpen"></div>
+      </div>
+
+      <div class="dropdown-menu">
+        <div class="dropdown-grid">
+          <a routerLink="/careers">Careers</a>
+        </div>
+      </div>
+    </div>
+
+    <a href="#" routerLinkActive="active">Blogs</a>
+    <a routerLink="/contact" routerLinkActive="active">Contact</a>
+  </nav>
+
+  <div class="admin-button-wrapper">
+    <button class="admin-button" (click)="openAdminModule()">
+      <span class="arrow-wrapper">
+        <span class="arrow">→</span>
+      </span>
+      <span class="btn-text"  (click)="goToContact()">Click here</span>
+    </button>
+  </div>
+</header>
+
+<!-- PAGE CONTENT WILL LOAD HERE -->
+<router-outlet></router-outlet>
+
+<!-- FOOTER -->
+<section class="levnet-footer">
+
+  <div class="footer-cta">
+    <h3>Have Questions? Talk To Us To Learn More!</h3>
+    <button class="explore-button" (click)="onViewMore()">Explore More</button>
+  </div>
+
+  <div class="footer-grid">
+    <div class="footer-column">
+      <h4>LEVNET Technologies</h4>
+      <p>
+        We provide technology-based business process solutions, next-gen mobility solutions,
+        and product development services.
+      </p>
+    </div>
+
+    <div class="footer-column">
+      <h4>Resources</h4>
+      <ul>
+        <li>LEVNET e-Environment Solutions Suite (CESS)</li>
+        <li>CESS eDistribution Management Solution</li>
+        <li>CESS eSupply Chain Management Solution</li>
+        <li>Supplier Management</li>
+        <li>Supply Chain Intelligence</li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>Contact Us</h4>
+      <form (submit)="onSendMessage($event)">
+        <input type="text" placeholder="Name" required />
+        <input type="email" placeholder="Email" required />
+        <textarea placeholder="Message" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 LEVNET. All rights reserved.</p>
+
+    <div class="footer-links">
+      <a href="#">About</a>
+      <a href="#">Our Services</a>
+      <a href="#">Careers</a>
+      <a href="#">Contact Us</a>
+    </div>
+
+    <div class="footer-social">
+      <i class="fa fa-facebook"></i>
+      <i class="fa fa-instagram"></i>
+      <i class="fa fa-twitter"></i>
+      <i class="fa fa-linkedin"></i>
+    </div>
+  </div>
+</section>
+
